@@ -1,64 +1,125 @@
 <div align="center">
   <h1>hi, i'm burak ege 👋</h1>
   <p><strong>computer engineering student · embedded systems enthusiast · aspiring low-level engineer</strong></p>
-  <p><em>connecting wires, questioning existence, and occasionally getting a successful build.</em></p>
+  <p><em>a carbon-based peripheral, currently attached to a breadboard.</em></p>
   <p>
     <a href="https://www.linkedin.com/in/burak-ege-yasar/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"></a>
     <a href="https://github.com/bitkicayi"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
+  </p>
+  <p>
+    <img alt="build: passing (allegedly)" src="https://img.shields.io/badge/build-passing%20%28allegedly%29-brightgreen?style=flat-square">
+    <img alt="coffee: critically low" src="https://img.shields.io/badge/coffee-critically%20low-6f4e37?style=flat-square">
+    <img alt="common ground: not found" src="https://img.shields.io/badge/common%20ground-not%20found-critical?style=flat-square">
+    <img alt="sleep: deprecated" src="https://img.shields.io/badge/sleep-deprecated-lightgrey?style=flat-square">
   </p>
 </div>
 
 ---
 
-### `bitkicayi@bitkicayi:~$ ./existence --verbose`
+### `bitkicayi@bitkicayi:~$ dmesg | grep -i human`
 
 ```console
-[  OK  ] computer engineering @ bursa technical university
-[  OK  ] coffee service: active
-[ RUN  ] long-term internship / embedded systems
-[ RUN  ] c++ firmware + web-based device control panels
-[  WIP ] getting comfortable with linux internals & device drivers
-[ WARN ] expected behavior != observed behavior
-[ INFO ] debugging reality... please do not unplug the board
+[    0.000000] Booting human v1.0 (bursa technical university, computer engineering)
+[    0.000420] coffee: filter coffee detected, brewing at 92°C
+[    0.133700] internship0: long-term embedded systems session started
+[    1.024000] firmware: c++ loaded, web control panel attached
+[    2.718281] uart0: ttyS0 at 115200 baud, rx/tx swapped (again)
+[    3.141592] can0: bus-off, peer refused to acknowledge my existence
+[    4.000000] mqtt: broker is reconsidering its life choices... timeout
+[    6.022140] gnd: common ground not found, everything is floating, including me
+[   42.000000] kernel: learning device drivers, tainted by curiosity
+[  404.000000] meaning: not found
 ```
 
 ## 🧠 about me
 
-i'm studying computer engineering at Bursa Technical University, but to be completely honest, most of my days are spent having existential crises in front of a messy heap of wires, sensors, and randomly blinking LEDs on my desk. my answer to the absolute meaninglessness of the universe is building embedded systems that run purely on voltage and stubbornness: Raspberry Pi, STM32, ESP32, and other tiny pieces of silicon that somehow manage to make me question my own intelligence.
+```text
+BURAK-EGE(1)                    User Commands                   BURAK-EGE(1)
 
-currently, i'm doing a **long-term internship**, getting my hands dirty with embedded systems, hardware integration, and all the delightful ways electronics can refuse to cooperate. a good portion of my work involves **C++, firmware development, and web interfaces that make embedded devices slightly less miserable to interact with**. naturally, there's also an AI assistant involved, confidently generating code while i confidently pretend to understand all of it. somewhere between **CAN bus, RS-485, UART, MQTT**, and the occasional missing common ground, i've learned that debugging is less of a technical process and more of a philosophical confrontation with reality.
+NAME
+       burak-ege - converts filter coffee into firmware, with losses
 
-lately, i've been growing increasingly interested in **Embedded Linux, device drivers, and low-level systems programming**. i'd like to eventually understand what's actually happening beneath all those layers of abstraction instead of just celebrating when something mysteriously starts working. the dream is to get comfortable enough with **C, Linux internals, and hardware-software interactions** that i can confidently break things at a much lower level. progress is slow, the rabbit hole is deep, and the kernel doesn't particularly care about my feelings.
+SYNOPSIS
+       burak-ege [--internship=long-term] [--coffee=filter] [--sleep=optional]
 
-every now and then, i wander into backend development, networking, and whatever else catches my attention. i also hold a **Cisco CCNAv7 ITN certification**, which, unfortunately, has never convinced an uncooperative MQTT broker to reconsider its life choices.
+DESCRIPTION
+       Computer engineering student at Bursa Technical University.
+       Spends most days having existential crises in front of a heap of
+       wires, sensors and randomly blinking LEDs, building embedded systems
+       that run purely on voltage and stubbornness: Raspberry Pi, STM32,
+       ESP32, and other tiny pieces of silicon that question his...
+       ...that question everyone's intelligence equally.
 
-**in short:** the loops are infinite, the documentation is occasionally fictional, and half the code probably works for reasons nobody fully understands. the universe remains profoundly indifferent to whether my firmware compiles, but as long as there's fresh filter coffee on the desk and another piece of hardware refusing to cooperate, i suppose there's still a reason to get up tomorrow.
+       Currently in a long-term internship: C++ firmware, hardware
+       integration, and web interfaces that make embedded devices slightly
+       less miserable to interact with. An AI assistant confidently
+       generates code; the human confidently pretends to understand it.
+
+OPTIONS
+       --can, --rs485, --uart, --mqtt
+              Make devices talk to each other. Agreement not guaranteed.
+
+       --lower-level
+              Embedded Linux, device drivers, C and Linux internals.
+              Aspiring, not claiming mastery. Progress is slow, the rabbit
+              hole is deep, and the kernel does not care about feelings.
+
+       --ccna
+              Cisco CCNAv7 ITN certified. Has never once convinced an
+              uncooperative MQTT broker to reconsider its life choices.
+
+       --wander
+              Backend, networking, and whatever else looks interesting
+              at 2 AM.
+
+BUGS
+       Debugging is less a technical process than a philosophical
+       confrontation with reality.
+
+       The loops are infinite, the documentation is occasionally fictional,
+       and half the code works for reasons nobody fully understands.
+
+       Will forget the common ground at least once per project.
+
+SEE ALSO
+       coffee(7), multimeter(1), existential-crisis(3), stackoverflow(∞)
+
+bursa                          uptime: questionable              BURAK-EGE(1)
+```
 
 ---
 
 ## ⚙️ currently in the lab
 
-| what i'm doing | what's actually happening |
-| :--- | :--- |
-| **embedded development** | working with microcontrollers, firmware, peripherals, and occasionally suspicious wiring |
-| **device interfaces** | building web-based monitoring and control panels for embedded hardware |
-| **communication & integration** | getting devices to talk through CAN, RS-485, UART, and MQTT — preferably without arguing |
-| **the next rabbit hole** | learning more C, Embedded Linux, Linux internals, and device drivers; *aspiring*, not claiming mastery |
+`bitkicayi@bitkicayi:~$ ps aux --sort=-%coffee`
+
+| process | stat | what's actually happening |
+| :--- | :---: | :--- |
+| **embedded-development** | `R` running | microcontrollers, firmware, peripherals, and occasionally suspicious wiring |
+| **device-interfaces** | `R` running | web-based monitoring and control panels for hardware that would rather not be monitored |
+| **comms-integration** | `D` arguing | CAN, RS-485, UART and MQTT, ideally without anyone raising their voltage |
+| **the-next-rabbit-hole** | `S` downloading | C, Embedded Linux, Linux internals and device drivers. *aspiring*, not claiming mastery |
+| **sleep** | `Z` zombie | parent process exited years ago. nobody has reaped it |
 
 ## 🚀 featured projects
 
-| project | description | tech |
+`bitkicayi@bitkicayi:~$ ls ~/projects --sort=survival`
+
+| project | what it does | tech |
 | :--- | :--- | :--- |
-| [**wireless-packet-scheduler**](https://github.com/bitkicayi/wireless-packet-scheduler) | adaptive wireless scheduling to reduce packet collisions and loss | `python` · `LoPy4` |
-| [**hamming-sec-ded-encoder**](https://github.com/bitkicayi/hamming-sec-ded-encoder) | hamming SEC-DED error detection and correction | `java` |
-| [**heart-disease-naive-bayes**](https://github.com/bitkicayi/heart-disease-naive-bayes) | classification using the Cleveland dataset | `python` · `scikit-learn` |
-| [**syntax-highlighter**](https://github.com/bitkicayi/syntax-highlighter) | syntax highlighting with real-time parsing | `java` |
-| [**pandoc-converter**](https://github.com/bitkicayi/pandoc-converter) | a modern document conversion tool built for Pardus | `shell` |
-| [**botanical-garden-dbms**](https://github.com/bitkicayi/botanical-garden-dbms) | a database-backed botanical garden management project | `php` · `sql` |
+| [**paper-exorcist**](https://github.com/bitkicayi/paper-exorcist) | evicts shadows from phone photos of paper. the words leave as a clean, searchable pdf | `bash` · `python` · `opencv` · `tesseract` |
+| [**wireless-packet-scheduler**](https://github.com/bitkicayi/wireless-packet-scheduler) | adaptive wireless scheduling, so packets stop treating the air like bumper cars | `python` · `LoPy4` |
+| [**hamming-sec-ded-encoder**](https://github.com/bitkicayi/hamming-sec-ded-encoder) | detects two errors, corrects one. a better ratio than most humans | `java` |
+| [**heart-disease-naive-bayes**](https://github.com/bitkicayi/heart-disease-naive-bayes) | classification on the Cleveland dataset. naive by name, hopefully not by nature | `python` · `scikit-learn` |
+| [**syntax-highlighter**](https://github.com/bitkicayi/syntax-highlighter) | real-time parsing that colors your code. the bugs stay the same color | `java` |
+| [**pandoc-converter**](https://github.com/bitkicayi/pandoc-converter) | modern document conversion for Pardus. documents go in, different documents come out | `shell` |
+| [**botanical-garden-dbms**](https://github.com/bitkicayi/botanical-garden-dbms) | a database for a botanical garden. the plants never asked for one | `php` · `sql` |
 
 ---
 
-## 🧰 toolbox
+## 🧰 loaded modules
+
+`bitkicayi@bitkicayi:~$ lsmod | grep -v regret`
 
 **embedded, hardware & systems**
 
@@ -83,6 +144,7 @@ every now and then, i wander into backend development, networking, and whatever 
 ![Express](https://img.shields.io/badge/Express-404D59?style=for-the-badge&logo=express&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 <details>
@@ -95,27 +157,33 @@ every now and then, i wander into backend development, networking, and whatever 
 4. question every decision that led here
 5. discover a missing ground connection
 6. repeat, now with coffee
+7. it works. do not touch it. do not breathe near it.
+8. touch it.
+
+Kernel panic - not syncing: Attempted to kill coffee!
 ```
 
 </details>
 
 ---
 
-## 📊 github stats
+## 📊 telemetry
+
+<sub>collected by the universe. read by no one.</sub>
 
 <div align="center">
-  <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=bitkicayi&amp;theme=github_dark&amp;hide_border=true&amp;include_all_commits=false&amp;count_private=false">
+  <img alt="GitHub stats" height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=bitkicayi&amp;theme=github_dark">
+  <img alt="Top languages by commit" height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=bitkicayi&amp;theme=github_dark">
   <br>
-  <img alt="GitHub streak" src="https://nirzak-streak-stats.vercel.app/?user=bitkicayi&amp;theme=github-dark-blue&amp;hide_border=true">
-  <br>
-  <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bitkicayi&amp;theme=github_dark&amp;hide_border=true&amp;layout=compact">
+  <img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=bitkicayi&amp;theme=github-dark-blue&amp;hide_border=true">
 </div>
 
 <details>
-<summary><b>🏆 github trophies (the universe remains unimpressed)</b></summary>
+<summary><b>🏆 github trophies (the trophy server went out of business. the universe remains unimpressed.)</b></summary>
 
 <div align="center">
-  <img alt="GitHub trophies" src="https://github-profile-trophy.vercel.app/?username=bitkicayi&amp;theme=darkhub&amp;no-frame=true&amp;no-bg=true&amp;margin-w=4">
+  <img alt="Commits by hour of day" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=bitkicayi&amp;theme=github_dark&amp;utcOffset=3">
+  <p><sub>no trophies left. just forensic evidence of when the debugging happens.</sub></p>
 </div>
 
 </details>
@@ -124,10 +192,16 @@ every now and then, i wander into backend development, networking, and whatever 
 
 <div align="center">
 
-<code>bitkicayi@bitkicayi:~$ sudo apt install meaning-of-life</code>
+```console
+bitkicayi@bitkicayi:~$ sudo apt install meaning-of-life
+Reading package lists... Done
+E: Unable to locate package meaning-of-life
+```
 
-<sub>unable to locate package. have you tried turning the universe off and on again?</sub>
+<sub>have you tried turning the universe off and on again?</sub>
 
 <p>☕ <strong>powered by filter coffee, voltage, and unreasonable optimism.</strong></p>
+
+<sub>if you scrolled this far, the board is still not responding. thanks for checking in.</sub>
 
 </div>

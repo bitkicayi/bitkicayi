@@ -28,6 +28,7 @@
 [    4.000000] mqtt: broker is reconsidering its life choices... timeout
 [    6.022140] gnd: common ground not found, everything is floating, including me
 [   42.000000] kernel: learning device drivers, tainted by curiosity
+[   94.000000] EXT4-fs (nvme0n1p5): 94% full. instead of deleting anything, wrote a therapist
 [  404.000000] meaning: not found
 ```
 
@@ -81,8 +82,12 @@ BUGS
 
        Will forget the common ground at least once per project.
 
+       When the disk fills up, builds a tool to find out why instead of
+       deleting the obvious thing. The tool was right. It usually is.
+
 SEE ALSO
-       coffee(7), multimeter(1), existential-crisis(3), stackoverflow(∞)
+       coffee(7), multimeter(1), partition-therapist(8),
+       existential-crisis(3), stackoverflow(∞)
 
 bursa                          uptime: questionable              BURAK-EGE(1)
 ```
@@ -98,15 +103,37 @@ bursa                          uptime: questionable              BURAK-EGE(1)
 | **embedded-development** | `R` running | microcontrollers, firmware, peripherals, and occasionally suspicious wiring |
 | **device-interfaces** | `R` running | web-based monitoring and control panels for hardware that would rather not be monitored |
 | **comms-integration** | `D` arguing | CAN, RS-485, UART and MQTT, ideally without anyone raising their voltage |
+| **robot-joints** | `R` twitching | four actuators on one CAN bus, slowly being convinced to become an arm. the e-stop is the most tested feature |
+| **tiny-eyes** | `S` watching | an esp32 with a camera, learning faces. so far it mostly recognizes the shelf |
 | **the-next-rabbit-hole** | `S` downloading | C, Embedded Linux, Linux internals and device drivers. *aspiring*, not claiming mastery |
 | **sleep** | `Z` zombie | parent process exited years ago. nobody has reaped it |
 
 ## 🚀 featured projects
 
-`bitkicayi@bitkicayi:~$ ls ~/projects --sort=survival`
+`bitkicayi@bitkicayi:~$ ls ~/projects -t | head`
 
 | project | what it does | tech |
 | :--- | :--- | :--- |
+| [**partition-therapist**](https://github.com/bitkicayi/partition-therapist) | disk therapy for ubuntu servers. it listens, it cleans, it grows into the half of the disk the installer hid from you. it never shrinks anything | `python` · `curses` · `lvm` |
+| [**paper-exorcist**](https://github.com/bitkicayi/paper-exorcist) | evicts shadows from phone photos of paper. the words leave as a clean, searchable pdf | `bash` · `python` · `opencv` · `tesseract` |
+| [**xiao-camera-test**](https://github.com/bitkicayi/xiao-camera-test) | gave a thumb-sized esp32-s3 an eye and its own wi-fi. it streams a shelf in full hd. the shelf declined to comment | `c` · `esp-idf` · `platformio` |
+| [**dallas-sensor-tester**](https://github.com/bitkicayi/dallas-sensor-tester) | finds out which DS18B20 sensors in the workshop are alive. one was. employee of the month | `c++` · `nodemcu` |
+| [**wireless-packet-scheduler**](https://github.com/bitkicayi/wireless-packet-scheduler) | adaptive wireless scheduling, so packets stop treating the air like bumper cars | `python` · `LoPy4` |
+
+<details>
+<summary><b>🗄️ older sessions (still compile, probably)</b></summary>
+
+| project | what it does | tech |
+| :--- | :--- | :--- |
+| [**hamming-sec-ded-encoder**](https://github.com/bitkicayi/hamming-sec-ded-encoder) | detects two errors, corrects one. a better ratio than most humans | `java` |
+| [**heart-disease-naive-bayes**](https://github.com/bitkicayi/heart-disease-naive-bayes) | classification on the Cleveland dataset. naive by name, hopefully not by nature | `python` · `scikit-learn` |
+| [**syntax-highlighter**](https://github.com/bitkicayi/Syntax-Highlighter) | real-time parsing that colors your code. the bugs stay the same color | `java` |
+| [**pandoc-converter**](https://github.com/bitkicayi/pandoc-converter) | modern document conversion for Pardus. documents go in, different documents come out | `shell` |
+| [**botanical-garden-dbms**](https://github.com/bitkicayi/botanical-garden-dbms) | a database for a botanical garden. the plants never asked for one | `php` · `sql` |
+
+</details>
+
+--- | :--- | :--- |
 | [**paper-exorcist**](https://github.com/bitkicayi/paper-exorcist) | evicts shadows from phone photos of paper. the words leave as a clean, searchable pdf | `bash` · `python` · `opencv` · `tesseract` |
 | [**wireless-packet-scheduler**](https://github.com/bitkicayi/wireless-packet-scheduler) | adaptive wireless scheduling, so packets stop treating the air like bumper cars | `python` · `LoPy4` |
 | [**hamming-sec-ded-encoder**](https://github.com/bitkicayi/hamming-sec-ded-encoder) | detects two errors, corrects one. a better ratio than most humans | `java` |
@@ -132,6 +159,8 @@ bursa                          uptime: questionable              BURAK-EGE(1)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![PlatformIO](https://img.shields.io/badge/PlatformIO-F5822A?style=for-the-badge&logo=platformio&logoColor=white)
+![MQTT](https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white)
 
 **programming, backend & data**
 
@@ -202,6 +231,6 @@ E: Unable to locate package meaning-of-life
 
 <p>☕ <strong>powered by filter coffee, voltage, and unreasonable optimism.</strong></p>
 
-<sub>if you scrolled this far, the board is still not responding. thanks for checking in.</sub>
+<sub>if you scrolled this far, the board is still not responding. thanks for checking in. same time next week?</sub>
 
 </div>

@@ -133,15 +133,6 @@ bursa                          uptime: questionable              BURAK-EGE(1)
 
 </details>
 
---- | :--- | :--- |
-| [**paper-exorcist**](https://github.com/bitkicayi/paper-exorcist) | evicts shadows from phone photos of paper. the words leave as a clean, searchable pdf | `bash` · `python` · `opencv` · `tesseract` |
-| [**wireless-packet-scheduler**](https://github.com/bitkicayi/wireless-packet-scheduler) | adaptive wireless scheduling, so packets stop treating the air like bumper cars | `python` · `LoPy4` |
-| [**hamming-sec-ded-encoder**](https://github.com/bitkicayi/hamming-sec-ded-encoder) | detects two errors, corrects one. a better ratio than most humans | `java` |
-| [**heart-disease-naive-bayes**](https://github.com/bitkicayi/heart-disease-naive-bayes) | classification on the Cleveland dataset. naive by name, hopefully not by nature | `python` · `scikit-learn` |
-| [**syntax-highlighter**](https://github.com/bitkicayi/syntax-highlighter) | real-time parsing that colors your code. the bugs stay the same color | `java` |
-| [**pandoc-converter**](https://github.com/bitkicayi/pandoc-converter) | modern document conversion for Pardus. documents go in, different documents come out | `shell` |
-| [**botanical-garden-dbms**](https://github.com/bitkicayi/botanical-garden-dbms) | a database for a botanical garden. the plants never asked for one | `php` · `sql` |
-
 ---
 
 ## 🧰 loaded modules
